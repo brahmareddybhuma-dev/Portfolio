@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<meta name="theme-color" content="#102746">
+<meta name="theme-color" content="#f4eee4">
 <meta name="description" content="Brahma Reddy Bhuma — Lead Software Engineer and Technical Lead specializing in .NET, Blazor, and enterprise applications.">
 
 <title>Brahma Reddy Bhuma | Lead Software Engineer</title>
@@ -18,81 +18,85 @@
 <body>
 
 <!-- Header -->
-<header class="hero-section">
-    <div class="container-fluid">
+<header class="hero-section" id="top">
+    <nav class="top-nav" aria-label="Primary navigation">
+        <a class="nav-brand" href="#top" aria-label="Go to top">
+            <span>BR</span>
+        </a>
+        <div class="nav-links">
+            <a href="#intro">Introduction</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+        </div>
+        <a class="nav-cta" href="mailto:brahmareddybhuma5@gmail.com">
+            <span>Get in touch</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+    </nav>
 
+    <div class="container-fluid hero-content">
         <div class="row align-items-center">
+            <div class="col-lg-8 profile-column">
+                <div class="profile-area">
+                    <div class="profile-photo-wrap">
+                        <img src="images/profile.jpg" class="profile-img" alt="Portrait of Brahma Reddy Bhuma">
+                        <span class="availability-dot" aria-label="Available for opportunities"></span>
+                    </div>
 
-            <div class="col-lg-6 profile-column">
-                <div class="profile-area d-flex align-items-center">
+                    <div class="profile-text">
+                        <p class="eyebrow"><span></span> Lead Software Engineer</p>
+                        <h1>Brahma Reddy<br><strong>Bhuma.</strong></h1>
+                        <p class="hero-summary">Technical leader building secure, scalable enterprise products across financial services, manufacturing and e-commerce.</p>
 
-                    <img src="images/profile.jpg" class="profile-img" alt="Portrait of Brahma Reddy Bhuma">
-
-                    <div class="profile-text ms-4">
-                        <h1>Brahma Reddy Bhuma</h1>
-
-                        <p class="role-title">
-                            Lead Software Engineer |
-                            Technical Lead
-                        </p>
-
-                        <p class="tech-stack">
-                            ASP.NET Core | Blazor | C# | Web API | SQL Server | Oracle
-                            <span>Enterprise Application Development</span>
-                        </p>
+                        <div class="hero-actions">
+                            <a class="primary-action" href="#experience">View experience <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+                            <a class="secondary-action" href="https://www.linkedin.com/in/brahma-reddy-bhuma-586496152/" target="_blank" rel="noopener noreferrer">
+                                <i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn
+                            </a>
+                        </div>
 
                         <div class="contact-info">
-
-                            <a href="mailto:brahmareddybhuma5@gmail.com">
-                                <i class="fa-solid fa-envelope"></i>
-                                brahmareddybhuma5@gmail.com
-                            </a>
-
-                            <a href="tel:+918466031466">
-                                <i class="fa-solid fa-phone"></i>
-                                +91 8466031466
-                            </a>
-
-                            <a class="linkedin-label" href="https://www.linkedin.com/in/brahma-reddy-bhuma-586496152/" target="_blank" rel="noopener noreferrer">
-                                <i class="fa-brands fa-linkedin"></i>
-                                brahma-reddy-bhuma-586496152
-                            </a>
-
+                            <a href="mailto:brahmareddybhuma5@gmail.com"><i class="fa-solid fa-envelope"></i><span>brahmareddybhuma5@gmail.com</span></a>
+                            <a href="tel:+918466031466"><i class="fa-solid fa-phone"></i><span>+91 8466031466</span></a>
                         </div>
                     </div>
-
                 </div>
             </div>
 
-            <div class="col-lg-6 banner-column">
-
-                <div class="banner-text">
-                    <div class="banner-skyline" aria-hidden="true">
-                        <span></span><span></span><span></span><span></span><span></span>
-                        <span></span><span></span><span></span><span></span><span></span>
-                        <span></span><span></span>
-                    </div>
-                    <h2>
-                        Building
-                        <span>Scalable Solutions</span>
-                        for a Better Tomorrow
-                    </h2>
-
-                    <p>
-                        People | Process | Technology | Impact
-                    </p>
-                    <div class="banner-aside" aria-label="Learn, lead, build, grow">
-                        <span>Learn</span><span>Lead</span><span>Build</span><span>Grow</span>
-                        <i></i>
-                    </div>
+            <div class="col-lg-4 hero-stat-column">
+                <div class="hero-stat">
+                    <span class="stat-number">8.9</span>
+                    <span class="stat-plus">+</span>
+                    <p>Years of<br>engineering experience</p>
                 </div>
-
+                <div class="hero-tech">
+                    <span class="hero-tech-featured">.NET Core</span><span class="hero-tech-featured">.NET 8/9/10</span><span>Blazor</span><span>Azure</span><span>SQL</span>
+                </div>
             </div>
-
         </div>
-
     </div>
 </header>
+
+<section class="intro-section" id="intro" aria-labelledby="intro-title">
+    <div class="intro-layout">
+        <div class="intro-visual" id="intro-visual">
+            <img src="images/profile.jpg" alt="Portrait of Brahma Reddy Bhuma">
+            <span class="intro-frame-mark" aria-hidden="true">BR / 01</span>
+            <span class="intro-caption" id="intro-caption" aria-live="polite">Thoughtful engineering. Measurable impact.</span>
+            <button class="intro-play" id="intro-play" type="button" aria-controls="intro-caption" aria-pressed="false">
+                <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
+                <span>Play spoken introduction</span>
+            </button>
+        </div>
+        <div class="intro-copy">
+            <p class="section-kicker">Spoken introduction <span>— about 20 sec</span></p>
+            <h2 id="intro-title">Good work starts<br>with <em>good people.</em></h2>
+            <p>Get to know my approach to building dependable software, growing strong teams, and solving meaningful problems.</p>
+            <a href="#experience">Explore my work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </div>
+</section>
 
 <!-- Highlights -->
 
@@ -240,7 +244,7 @@ Education
 
 <div class="col-lg-7">
 
-<div class="experience-section">
+<div class="experience-section" id="experience">
 
 <h2>Professional Experience</h2>
 
@@ -361,7 +365,7 @@ Lead Software Engineer | Virtusa Consulting Services Private Ltd.
 
 </div>
 
-<section class="key-projects" aria-labelledby="key-projects-title">
+<section class="key-projects" id="projects" aria-labelledby="key-projects-title">
 <h2 id="key-projects-title">Key Projects</h2>
 
 <div class="project-grid">
@@ -415,7 +419,7 @@ Lead Software Engineer | Virtusa Consulting Services Private Ltd.
 
 <!-- RIGHT -->
 
-<div class="col-lg-2">
+<div class="col-lg-2" id="skills">
 
 <div class="card custom-card">
 
@@ -423,10 +427,10 @@ Lead Software Engineer | Virtusa Consulting Services Private Ltd.
 Technical Skills
 </div>
 
-<div class="card-body">
+<div class="card-body skills-grid">
 
+<div class="skill-group">
 <h6>Backend Technologies</h6>
-
 <ul>
 <li>ASP.NET Core</li>
 <li>.NET 6–10</li>
@@ -440,9 +444,10 @@ Technical Skills
 <li>Windows Services</li>
 <li>SignalR</li>
 </ul>
+</div>
 
+<div class="skill-group">
 <h6>Frontend</h6>
-
 <ul>
 <li>Blazor Server &amp; WebAssembly</li>
 <li>HTML5</li>
@@ -452,9 +457,10 @@ Technical Skills
 <li>jQuery</li>
 <li>AJAX</li>
 </ul>
+</div>
 
+<div class="skill-group">
 <h6>Database Technologies</h6>
-
 <ul>
 <li>SQL Server</li>
 <li>Oracle 19c</li>
@@ -464,9 +470,10 @@ Technical Skills
 <li>Views &amp; Triggers</li>
 <li>Functions &amp; Indexing</li>
 </ul>
+</div>
 
+<div class="skill-group">
 <h6>Architecture &amp; Integration</h6>
-
 <ul>
 <li>N-tier, OOP, SOLID &amp; Design Patterns</li>
 <li>Dependency Injection &amp; Repository Pattern</li>
@@ -474,38 +481,43 @@ Technical Skills
 <li>REST API &amp; Third-Party Integration</li>
 <li>RabbitMQ, SAP &amp; Data Synchronization</li>
 </ul>
+</div>
 
+<div class="skill-group">
 <h6>DevOps &amp; Version Control</h6>
-
 <ul>
 <li>GitHub, GitHub Copilot</li>
 <li>Azure DevOps, TFS &amp; VSS</li>
 <li>CI/CD Concepts &amp; IIS Deployment</li>
 </ul>
+</div>
 
+<div class="skill-group">
 <h6>Development Tools</h6>
-
 <ul>
 <li>Visual Studio 2017, 2019 &amp; 2022</li>
 <li>SQL Server Management Studio</li>
 <li>Oracle SQL Developer &amp; Postman</li>
 </ul>
+</div>
 
+<div class="skill-group">
 <h6>Delivery &amp; Leadership</h6>
-
 <ul>
 <li>Agile Scrum, SDLC &amp; Requirements Analysis</li>
 <li>Sprint Planning, Estimation &amp; Release Management</li>
 <li>Code Reviews, Production Support &amp; Incident Resolution</li>
 <li>Team Mentoring, Client &amp; Stakeholder Management</li>
 </ul>
+</div>
 
+<div class="skill-group">
 <h6>Domain Expertise</h6>
-
 <ul>
 <li>Financial Services, Trading &amp; Wealth Management</li>
 <li>E-Commerce, Manufacturing &amp; Enterprise Applications</li>
 </ul>
+</div>
 
 </div>
 
@@ -546,6 +558,82 @@ Continuous Growth
 </footer>
 
 <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script>
+    const introPlayButton = document.getElementById("intro-play");
+    const introVisual = document.getElementById("intro-visual");
+    const introCaption = document.getElementById("intro-caption");
+    const introDefaultCaption = "Thoughtful engineering. Measurable impact.";
+    const introLines = [
+        "I’m Brahma Reddy Bhuma, a Lead Software Engineer and Technical Lead.",
+        "I have over eight years of experience building enterprise software with .NET.",
+        "I focus on secure applications, thoughtful architecture, and dependable delivery.",
+        "I enjoy mentoring teams and turning complex challenges into practical solutions.",
+        "Let’s build what’s next."
+    ];
+    let introIsPlaying = false;
+
+    function finishIntroduction(message) {
+        introIsPlaying = false;
+        introVisual.classList.remove("is-playing");
+        introPlayButton.setAttribute("aria-pressed", "false");
+        introPlayButton.querySelector("span").textContent = "Replay spoken introduction";
+        if (message) {
+            introCaption.textContent = message;
+        }
+    }
+
+    function selectEnglishVoice() {
+        const voices = window.speechSynthesis.getVoices();
+        const englishVoices = voices.filter(voice => /^en(-|$)/i.test(voice.lang));
+        const masculineVoice = englishVoices.find(voice => /\b(male|guy|david|mark|daniel|alex|james|ravi|prabhat|rishi)\b/i.test(voice.name));
+        return masculineVoice || englishVoices.find(voice => /^en-IN$/i.test(voice.lang)) || englishVoices[0];
+    }
+
+    function speakIntroductionLine(index, voice) {
+        if (!introIsPlaying) return;
+        if (index >= introLines.length) {
+            finishIntroduction(introDefaultCaption);
+            return;
+        }
+
+        introCaption.textContent = introLines[index];
+        const utterance = new SpeechSynthesisUtterance(introLines[index]);
+        utterance.lang = voice ? voice.lang : "en-IN";
+        utterance.pitch = 0.88;
+        utterance.rate = 0.92;
+        utterance.volume = 1;
+        if (voice) utterance.voice = voice;
+        utterance.onend = () => speakIntroductionLine(index + 1, voice);
+        utterance.onerror = () => {
+            if (introIsPlaying) {
+                finishIntroduction("Voice playback failed. Check your browser’s speech settings and try again.");
+            }
+        };
+        window.speechSynthesis.speak(utterance);
+    }
+
+    introPlayButton.addEventListener("click", () => {
+        if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+            finishIntroduction("Spoken introductions are not supported by this browser.");
+            return;
+        }
+
+        if (introIsPlaying) {
+            introIsPlaying = false;
+            window.speechSynthesis.cancel();
+            finishIntroduction(introDefaultCaption);
+            introPlayButton.querySelector("span").textContent = "Play spoken introduction";
+            return;
+        }
+
+        const voice = selectEnglishVoice();
+        introIsPlaying = true;
+        introVisual.classList.add("is-playing");
+        introPlayButton.setAttribute("aria-pressed", "true");
+        introPlayButton.querySelector("span").textContent = "Stop introduction";
+        speakIntroductionLine(0, voice);
+    });
+</script>
 
 </body>
 </html>
