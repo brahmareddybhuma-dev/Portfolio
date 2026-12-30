@@ -2565,6 +2565,7 @@ img {
     }
 
     .nav-links {
+        display: flex;
         order: 3;
         flex: 1 0 100%;
         width: 100%;
@@ -2617,17 +2618,21 @@ img {
     }
 
     .hero-section .profile-text > .eyebrow {
-        display: block !important;
-        width: 100%;
+        display: inline-flex !important;
+        width: fit-content;
+        max-width: 100%;
         margin: 0 0 14px;
+        padding: 6px 10px;
+        border-left: 2px solid #c85c3c;
+        background: rgba(200, 92, 60, 0.08);
         color: #a64e35;
-        font-size: 0.8rem;
+        font-size: clamp(0.7rem, 3.2vw, 0.8rem);
         font-weight: 800;
-        letter-spacing: 0.06em;
-        line-height: 1.45;
+        letter-spacing: 0.045em;
+        line-height: 1.35;
         text-align: left;
         text-transform: uppercase;
-        white-space: normal;
+        white-space: nowrap;
     }
 
     .main-content-section .col-lg-3 {
