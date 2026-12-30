@@ -20,4 +20,4 @@ The production site is generated in `dist/`. Existing portfolio images, Bootstra
 
 ## GitHub Pages
 
-The GitHub Actions workflow builds and deploys `dist/` on pushes to `main`. In the repository’s **Settings → Pages**, set the build and deployment source to **GitHub Actions**. Vite uses `/Portfolio/` as the production base path for this project site.
+The GitHub Actions workflow builds and deploys `dist/` on pushes to `main`. In the repository’s **Settings → Pages**, set the build and deployment source to **GitHub Actions**. For the account-level URL `https://brahmareddybhuma-dev.github.io/`, the repository must be named `brahmareddybhuma-dev.github.io`; Vite builds with `/` as its production base path.

@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: process.env.GITHUB_ACTIONS ? '/Portfolio/' : '/',
+  base: '/',
   server: {
     watch: {
       ignored: ['**/.vs/**'],
