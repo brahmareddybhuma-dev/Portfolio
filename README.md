@@ -16,7 +16,7 @@ npm run build
 npm run preview
 ```
 
-The production site is generated in `dist/`. Existing portfolio images, Bootstrap styles, Font Awesome icons, and responsive styles are bundled from the repository.
+The production site is generated in `dist/`. Existing portfolio images, Bootstrap styles, Font Awesome icons, and responsive styles are bundled from the repository. The **Download resume** action serves the provided PDF from `public/Brahma-Reddy-Bhuma-Resume.pdf`.
 
 ## GitHub Pages
 

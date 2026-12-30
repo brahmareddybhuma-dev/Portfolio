@@ -160,6 +160,7 @@ function Hero() {
                 <div className="hero-actions">
                   <a className="primary-action" href="#experience">View experience <i className="fa-solid fa-arrow-down" aria-hidden="true" /></a>
                   <a className="secondary-action" href="https://www.linkedin.com/in/brahma-reddy-bhuma-586496152/" target="_blank" rel="noopener noreferrer"><i className="fa-brands fa-linkedin" aria-hidden="true" /> LinkedIn</a>
+                  <a className="secondary-action resume-action" href={`${import.meta.env.BASE_URL}Brahma-Reddy-Bhuma-Resume.pdf`} download="Brahma-Reddy-Bhuma-Resume.pdf"><i className="fa-solid fa-download" aria-hidden="true" /> Download resume</a>
                 </div>
                 <div className="contact-info">
                   <a href="mailto:brahmareddybhuma5@gmail.com"><i className="fa-solid fa-envelope" aria-hidden="true" /><span>brahmareddybhuma5@gmail.com</span></a>
