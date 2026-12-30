@@ -1,0 +1,1253 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for App.jsx</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="prettify.css" />
+    <link rel="stylesheet" href="base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="theme.js"></script>
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    
+    <div class='pad1'>
+        
+        <label class="theme-select quiet">
+            Theme
+            <select id="themeSelect" autocomplete="off">
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+                <option value="legacy">Legacy</option>
+            </select>
+        </label>
+
+        <h1><a href="index.html">All files</a> App.jsx</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>81/81</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>33/33</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>32/32</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>71/71</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a>
+<a name='L187'></a><a href='#L187'>187</a>
+<a name='L188'></a><a href='#L188'>188</a>
+<a name='L189'></a><a href='#L189'>189</a>
+<a name='L190'></a><a href='#L190'>190</a>
+<a name='L191'></a><a href='#L191'>191</a>
+<a name='L192'></a><a href='#L192'>192</a>
+<a name='L193'></a><a href='#L193'>193</a>
+<a name='L194'></a><a href='#L194'>194</a>
+<a name='L195'></a><a href='#L195'>195</a>
+<a name='L196'></a><a href='#L196'>196</a>
+<a name='L197'></a><a href='#L197'>197</a>
+<a name='L198'></a><a href='#L198'>198</a>
+<a name='L199'></a><a href='#L199'>199</a>
+<a name='L200'></a><a href='#L200'>200</a>
+<a name='L201'></a><a href='#L201'>201</a>
+<a name='L202'></a><a href='#L202'>202</a>
+<a name='L203'></a><a href='#L203'>203</a>
+<a name='L204'></a><a href='#L204'>204</a>
+<a name='L205'></a><a href='#L205'>205</a>
+<a name='L206'></a><a href='#L206'>206</a>
+<a name='L207'></a><a href='#L207'>207</a>
+<a name='L208'></a><a href='#L208'>208</a>
+<a name='L209'></a><a href='#L209'>209</a>
+<a name='L210'></a><a href='#L210'>210</a>
+<a name='L211'></a><a href='#L211'>211</a>
+<a name='L212'></a><a href='#L212'>212</a>
+<a name='L213'></a><a href='#L213'>213</a>
+<a name='L214'></a><a href='#L214'>214</a>
+<a name='L215'></a><a href='#L215'>215</a>
+<a name='L216'></a><a href='#L216'>216</a>
+<a name='L217'></a><a href='#L217'>217</a>
+<a name='L218'></a><a href='#L218'>218</a>
+<a name='L219'></a><a href='#L219'>219</a>
+<a name='L220'></a><a href='#L220'>220</a>
+<a name='L221'></a><a href='#L221'>221</a>
+<a name='L222'></a><a href='#L222'>222</a>
+<a name='L223'></a><a href='#L223'>223</a>
+<a name='L224'></a><a href='#L224'>224</a>
+<a name='L225'></a><a href='#L225'>225</a>
+<a name='L226'></a><a href='#L226'>226</a>
+<a name='L227'></a><a href='#L227'>227</a>
+<a name='L228'></a><a href='#L228'>228</a>
+<a name='L229'></a><a href='#L229'>229</a>
+<a name='L230'></a><a href='#L230'>230</a>
+<a name='L231'></a><a href='#L231'>231</a>
+<a name='L232'></a><a href='#L232'>232</a>
+<a name='L233'></a><a href='#L233'>233</a>
+<a name='L234'></a><a href='#L234'>234</a>
+<a name='L235'></a><a href='#L235'>235</a>
+<a name='L236'></a><a href='#L236'>236</a>
+<a name='L237'></a><a href='#L237'>237</a>
+<a name='L238'></a><a href='#L238'>238</a>
+<a name='L239'></a><a href='#L239'>239</a>
+<a name='L240'></a><a href='#L240'>240</a>
+<a name='L241'></a><a href='#L241'>241</a>
+<a name='L242'></a><a href='#L242'>242</a>
+<a name='L243'></a><a href='#L243'>243</a>
+<a name='L244'></a><a href='#L244'>244</a>
+<a name='L245'></a><a href='#L245'>245</a>
+<a name='L246'></a><a href='#L246'>246</a>
+<a name='L247'></a><a href='#L247'>247</a>
+<a name='L248'></a><a href='#L248'>248</a>
+<a name='L249'></a><a href='#L249'>249</a>
+<a name='L250'></a><a href='#L250'>250</a>
+<a name='L251'></a><a href='#L251'>251</a>
+<a name='L252'></a><a href='#L252'>252</a>
+<a name='L253'></a><a href='#L253'>253</a>
+<a name='L254'></a><a href='#L254'>254</a>
+<a name='L255'></a><a href='#L255'>255</a>
+<a name='L256'></a><a href='#L256'>256</a>
+<a name='L257'></a><a href='#L257'>257</a>
+<a name='L258'></a><a href='#L258'>258</a>
+<a name='L259'></a><a href='#L259'>259</a>
+<a name='L260'></a><a href='#L260'>260</a>
+<a name='L261'></a><a href='#L261'>261</a>
+<a name='L262'></a><a href='#L262'>262</a>
+<a name='L263'></a><a href='#L263'>263</a>
+<a name='L264'></a><a href='#L264'>264</a>
+<a name='L265'></a><a href='#L265'>265</a>
+<a name='L266'></a><a href='#L266'>266</a>
+<a name='L267'></a><a href='#L267'>267</a>
+<a name='L268'></a><a href='#L268'>268</a>
+<a name='L269'></a><a href='#L269'>269</a>
+<a name='L270'></a><a href='#L270'>270</a>
+<a name='L271'></a><a href='#L271'>271</a>
+<a name='L272'></a><a href='#L272'>272</a>
+<a name='L273'></a><a href='#L273'>273</a>
+<a name='L274'></a><a href='#L274'>274</a>
+<a name='L275'></a><a href='#L275'>275</a>
+<a name='L276'></a><a href='#L276'>276</a>
+<a name='L277'></a><a href='#L277'>277</a>
+<a name='L278'></a><a href='#L278'>278</a>
+<a name='L279'></a><a href='#L279'>279</a>
+<a name='L280'></a><a href='#L280'>280</a>
+<a name='L281'></a><a href='#L281'>281</a>
+<a name='L282'></a><a href='#L282'>282</a>
+<a name='L283'></a><a href='#L283'>283</a>
+<a name='L284'></a><a href='#L284'>284</a>
+<a name='L285'></a><a href='#L285'>285</a>
+<a name='L286'></a><a href='#L286'>286</a>
+<a name='L287'></a><a href='#L287'>287</a>
+<a name='L288'></a><a href='#L288'>288</a>
+<a name='L289'></a><a href='#L289'>289</a>
+<a name='L290'></a><a href='#L290'>290</a>
+<a name='L291'></a><a href='#L291'>291</a>
+<a name='L292'></a><a href='#L292'>292</a>
+<a name='L293'></a><a href='#L293'>293</a>
+<a name='L294'></a><a href='#L294'>294</a>
+<a name='L295'></a><a href='#L295'>295</a>
+<a name='L296'></a><a href='#L296'>296</a>
+<a name='L297'></a><a href='#L297'>297</a>
+<a name='L298'></a><a href='#L298'>298</a>
+<a name='L299'></a><a href='#L299'>299</a>
+<a name='L300'></a><a href='#L300'>300</a>
+<a name='L301'></a><a href='#L301'>301</a>
+<a name='L302'></a><a href='#L302'>302</a>
+<a name='L303'></a><a href='#L303'>303</a>
+<a name='L304'></a><a href='#L304'>304</a>
+<a name='L305'></a><a href='#L305'>305</a>
+<a name='L306'></a><a href='#L306'>306</a>
+<a name='L307'></a><a href='#L307'>307</a>
+<a name='L308'></a><a href='#L308'>308</a>
+<a name='L309'></a><a href='#L309'>309</a>
+<a name='L310'></a><a href='#L310'>310</a>
+<a name='L311'></a><a href='#L311'>311</a>
+<a name='L312'></a><a href='#L312'>312</a>
+<a name='L313'></a><a href='#L313'>313</a>
+<a name='L314'></a><a href='#L314'>314</a>
+<a name='L315'></a><a href='#L315'>315</a>
+<a name='L316'></a><a href='#L316'>316</a>
+<a name='L317'></a><a href='#L317'>317</a>
+<a name='L318'></a><a href='#L318'>318</a>
+<a name='L319'></a><a href='#L319'>319</a>
+<a name='L320'></a><a href='#L320'>320</a>
+<a name='L321'></a><a href='#L321'>321</a>
+<a name='L322'></a><a href='#L322'>322</a>
+<a name='L323'></a><a href='#L323'>323</a>
+<a name='L324'></a><a href='#L324'>324</a>
+<a name='L325'></a><a href='#L325'>325</a>
+<a name='L326'></a><a href='#L326'>326</a>
+<a name='L327'></a><a href='#L327'>327</a>
+<a name='L328'></a><a href='#L328'>328</a>
+<a name='L329'></a><a href='#L329'>329</a>
+<a name='L330'></a><a href='#L330'>330</a>
+<a name='L331'></a><a href='#L331'>331</a>
+<a name='L332'></a><a href='#L332'>332</a>
+<a name='L333'></a><a href='#L333'>333</a>
+<a name='L334'></a><a href='#L334'>334</a>
+<a name='L335'></a><a href='#L335'>335</a>
+<a name='L336'></a><a href='#L336'>336</a>
+<a name='L337'></a><a href='#L337'>337</a>
+<a name='L338'></a><a href='#L338'>338</a>
+<a name='L339'></a><a href='#L339'>339</a>
+<a name='L340'></a><a href='#L340'>340</a>
+<a name='L341'></a><a href='#L341'>341</a>
+<a name='L342'></a><a href='#L342'>342</a>
+<a name='L343'></a><a href='#L343'>343</a>
+<a name='L344'></a><a href='#L344'>344</a>
+<a name='L345'></a><a href='#L345'>345</a>
+<a name='L346'></a><a href='#L346'>346</a>
+<a name='L347'></a><a href='#L347'>347</a>
+<a name='L348'></a><a href='#L348'>348</a>
+<a name='L349'></a><a href='#L349'>349</a>
+<a name='L350'></a><a href='#L350'>350</a>
+<a name='L351'></a><a href='#L351'>351</a>
+<a name='L352'></a><a href='#L352'>352</a>
+<a name='L353'></a><a href='#L353'>353</a>
+<a name='L354'></a><a href='#L354'>354</a>
+<a name='L355'></a><a href='#L355'>355</a>
+<a name='L356'></a><a href='#L356'>356</a>
+<a name='L357'></a><a href='#L357'>357</a>
+<a name='L358'></a><a href='#L358'>358</a>
+<a name='L359'></a><a href='#L359'>359</a>
+<a name='L360'></a><a href='#L360'>360</a>
+<a name='L361'></a><a href='#L361'>361</a>
+<a name='L362'></a><a href='#L362'>362</a>
+<a name='L363'></a><a href='#L363'>363</a>
+<a name='L364'></a><a href='#L364'>364</a>
+<a name='L365'></a><a href='#L365'>365</a>
+<a name='L366'></a><a href='#L366'>366</a>
+<a name='L367'></a><a href='#L367'>367</a>
+<a name='L368'></a><a href='#L368'>368</a>
+<a name='L369'></a><a href='#L369'>369</a>
+<a name='L370'></a><a href='#L370'>370</a>
+<a name='L371'></a><a href='#L371'>371</a>
+<a name='L372'></a><a href='#L372'>372</a>
+<a name='L373'></a><a href='#L373'>373</a>
+<a name='L374'></a><a href='#L374'>374</a>
+<a name='L375'></a><a href='#L375'>375</a>
+<a name='L376'></a><a href='#L376'>376</a>
+<a name='L377'></a><a href='#L377'>377</a>
+<a name='L378'></a><a href='#L378'>378</a>
+<a name='L379'></a><a href='#L379'>379</a>
+<a name='L380'></a><a href='#L380'>380</a>
+<a name='L381'></a><a href='#L381'>381</a>
+<a name='L382'></a><a href='#L382'>382</a>
+<a name='L383'></a><a href='#L383'>383</a>
+<a name='L384'></a><a href='#L384'>384</a>
+<a name='L385'></a><a href='#L385'>385</a>
+<a name='L386'></a><a href='#L386'>386</a>
+<a name='L387'></a><a href='#L387'>387</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-yes">5x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">12x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">13x</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">11x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-yes">1x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">9x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">7x</span>
+<span class="cline-any cline-yes">2x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">26x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">60x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">50x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">100x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">40x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">70x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">230x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">40x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">80x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">420x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">10x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">import React, { useEffect, useRef, useState } from 'react';
+import profileImage from '../images/profile.jpg';
+import computershareImage from '../images/computershare.png';
+import pageIndustriesImage from '../images/page-industries.png';
+import revalsysImage from '../images/revalsys.webp';
+import tcsImage from '../images/tcs.png';
+import ustDellImage from '../images/ust-dell.png';
+import virtusaImage from '../images/virtusa.svg';
+import yanfengImage from '../images/yanfeng.png';
+&nbsp;
+const experience = [
+  {
+    dates: ['18 Nov 2024', 'Present'],
+    title: 'Lead Software Engineer | Virtusa Consulting Services Private Ltd.',
+    brands: [
+      { src: virtusaImage, alt: 'Virtusa Consulting Services', className: 'virtusa-brand' },
+      { src: computershareImage, alt: 'Computershare — People, Trust, Progress', className: 'computershare-brand' },
+    ],
+    brandLabel: 'Virtusa and Computershare',
+    details: &lt;&gt;&lt;strong&gt;Client:&lt;/strong&gt; Computershare Limited (Hong Kong) | &lt;strong&gt;Domain:&lt;/strong&gt; Financial Services / Trading&lt;/&gt;,
+    points: [
+      'Leading the design and development of enterprise-grade user security management applications',
+      'Architected secure authentication, authorization, and role-based access across financial applications',
+      'Implemented MFA and SSO solutions to enhance application security',
+      'Developed and integrated REST APIs for secure data exchange and audit logging',
+      'Optimized login performance, reducing latency by 30% and improving reliability',
+      'Collaborating with global stakeholders to deliver regulatory-compliant solutions',
+      'Mentoring team members and supporting Agile delivery processes',
+    ],
+    project: 'Computershare HK USM (User Security Management)',
+    stack: '.NET Core, .NET 8/9/10, C#, SQL Server, REST APIs, MFA, SSO, GitHub, Blazor',
+  },
+  {
+    dates: ['03 Nov 2023', '11 Nov 2024'],
+    title: 'Lead 1 - Software Engineering | UST Global',
+    brands: [{ src: ustDellImage, alt: 'UST and Dell', className: 'ust-brand' }],
+    brandLabel: 'UST and Dell',
+    details: &lt;&gt;&lt;strong&gt;Client:&lt;/strong&gt; Dell International Services India Private Limited | &lt;strong&gt;Project:&lt;/strong&gt; Castle Unified Hierarchy | &lt;strong&gt;Domain:&lt;/strong&gt; Enterprise Data Management&lt;/&gt;,
+    points: [
+      'Led development of customer-address hierarchies for global and domestic business operations',
+      'Integrated source and destination systems through RabbitMQ and scheduled Control-M batch processing',
+      'Supported PCF ingestion jobs to build customer hierarchies from DCN, BUID, ADID, MDMID, and UCID data',
+      'Handled requirements, estimates, design, development, demos, deployment, and release planning with client teams',
+      'Prepared requirements and estimation documents and resolved production issues',
+    ],
+    stack: 'ASP.NET Core, C#, SQL Server, RabbitMQ, Control-M, GitHub',
+  },
+  {
+    dates: ['04 Oct 2021', '31 Oct 2023'],
+    title: 'Systems Engineer | Tata Consultancy Services (TCS)',
+    brands: [
+      { src: tcsImage, alt: 'Tata Consultancy Services', className: 'tcs-brand' },
+      { src: yanfengImage, alt: 'Yanfeng Automotive Interiors Systems', className: 'yanfeng-brand' },
+    ],
+    brandLabel: 'Tata Consultancy Services and Yanfeng',
+    details: &lt;&gt;&lt;strong&gt;Client:&lt;/strong&gt; Yanfeng Automotive Interiors Systems Co., Ltd. | &lt;strong&gt;Project:&lt;/strong&gt; MIS Dashboard | &lt;strong&gt;Domain:&lt;/strong&gt; Manufacturing | &lt;strong&gt;Sites:&lt;/strong&gt; Queretaro, McCalla, Mississauga, Louisville, Frenchtown, Ramos&lt;/&gt;,
+    points: [
+      'Developed real-time dashboards to track manufacturing KPIs, hourly results, and production-line efficiency',
+      'Gathered stakeholder requirements and delivered business-critical features',
+      'Built responsive user interfaces with Blazor and .NET for operational data visualization',
+      'Supported the full delivery lifecycle, including development, testing, deployment, and production support',
+      'Contributed to sprint planning, estimation, release management, and client interactions',
+    ],
+    stack: 'Blazor, ASP.NET Core, C#, SQL Server, Entity Framework Core',
+  },
+  {
+    dates: ['01 Mar 2018', '30 Sep 2021'],
+    title: 'Dot Net Developer | Revalsys Technologies India Private Limited',
+    brands: [
+      { src: revalsysImage, alt: 'Revalsys Technologies', className: 'revalsys-brand' },
+      { src: pageIndustriesImage, alt: 'Page Industries, Jockey and Speedo', className: 'retail-brand' },
+    ],
+    brandLabel: 'Revalsys Technologies, Page Industries, Jockey and Speedo',
+    details: &lt;&gt;&lt;strong&gt;Client:&lt;/strong&gt; Page Industries (Jockey &amp;amp; Speedo) | &lt;strong&gt;Project:&lt;/strong&gt; Jockey/Speedo E-Commerce Applications | &lt;strong&gt;Domain:&lt;/strong&gt; E-Commerce&lt;/&gt;,
+    points: [
+      'Developed customer-facing and administration features for large-scale e-commerce applications',
+      'Implemented payment gateway integrations, shopping cart offers, and product bulk upload',
+      'Built Order Management, Product Management, and CRM complaint-management modules',
+      'Integrated e-commerce and SAP order workflows through WCF services',
+      'Automated marketplace order synchronization and processing through third-party APIs',
+      'Coordinated development, UAT, and production releases and deployments',
+    ],
+    stack: 'ASP.NET, C#, WCF, SQL Server, SAP Integration, JavaScript, jQuery',
+  },
+];
+&nbsp;
+const projects = [
+  {
+    icon: 'fa-shield-halved',
+    title: 'Computershare HK USM',
+    meta: 'Financial Services · Voyager Developer · Nov 2024–Present',
+    summary: 'Secure User Security Management platform centralizing authentication, authorization, and role-based access across financial applications.',
+    points: ['Built core modules with ASP.NET Core, C#, and SQL Server.', 'Delivered MFA, SSO, API integrations, and audit logging; optimized login latency by 30%.'],
+  },
+  {
+    icon: 'fa-diagram-project',
+    title: 'Castle Hierarchy',
+    meta: 'Dell Hierarchy · Lead 1 Developer · Nov 2023–Nov 2024',
+    summary: 'Customer-address hierarchy solution supporting global and domestic Dell sales operations.',
+    points: ['Synchronized source and destination data using RabbitMQ and Control-M batch processing.', 'Supported PCF ingestion jobs for DCN, BUID, ADID, MDMID, and UCID hierarchies.'],
+  },
+  {
+    icon: 'fa-chart-line',
+    title: 'MIS Dashboard',
+    meta: 'Manufacturing · Developer · Oct 2021–Oct 2023',
+    summary: 'Real-time production visibility for operators, team leaders, supervisors, and staff.',
+    points: ['Surfaced hourly results, production KPIs, and production-line status against plan.', 'Built responsive Blazor and .NET interfaces to help teams respond to deviations.'],
+  },
+  {
+    icon: 'fa-cart-shopping',
+    title: 'Jockey / Speedo E-Commerce',
+    meta: 'E-Commerce · Developer · Mar 2018–Sep 2021',
+    summary: 'Customer, administration, CRM, and integration features across the e-commerce platform.',
+    points: ['Delivered payment/cart offers, order management, product bulk upload, and complaint management.', 'Connected SAP through WCF and automated marketplace order processing through third-party APIs.'],
+  },
+];
+&nbsp;
+const skillGroups = [
+  { title: 'Backend Technologies', items: ['ASP.NET Core', '.NET 6–10', 'ASP.NET MVC &amp; Web Forms', 'C#', 'Web API', 'WCF', 'Entity Framework Core', 'LINQ', 'ADO.NET', 'Windows Services', 'SignalR'] },
+  { title: 'Frontend', items: ['Blazor Server &amp; WebAssembly', 'HTML5', 'CSS3', 'Bootstrap', 'JavaScript', 'jQuery', 'AJAX'] },
+  { title: 'Database Technologies', items: ['SQL Server', 'Oracle 19c', 'Stored Procedures', 'SQL Server 2008 R2, 2012, 2014, 2022', 'SQL Query Optimization', 'Views &amp; Triggers', 'Functions &amp; Indexing'] },
+  { title: 'Architecture &amp; Integration', items: ['N-tier, OOP, SOLID &amp; Design Patterns', 'Dependency Injection &amp; Repository Pattern', 'Authentication, Authorization, MFA, SSO &amp; RBAC', 'REST API &amp; Third-Party Integration', 'RabbitMQ, SAP &amp; Data Synchronization'] },
+  { title: 'DevOps &amp; Version Control', items: ['GitHub, GitHub Copilot', 'Azure DevOps, TFS &amp; VSS', 'CI/CD Concepts &amp; IIS Deployment'] },
+  { title: 'Development Tools', items: ['Visual Studio 2017, 2019 &amp; 2022', 'SQL Server Management Studio', 'Oracle SQL Developer &amp; Postman'] },
+  { title: 'Delivery &amp; Leadership', items: ['Agile Scrum, SDLC &amp; Requirements Analysis', 'Sprint Planning, Estimation &amp; Release Management', 'Code Reviews, Production Support &amp; Incident Resolution', 'Team Mentoring, Client &amp; Stakeholder Management'] },
+  { title: 'Domain Expertise', items: ['Financial Services, Trading &amp; Wealth Management', 'E-Commerce, Manufacturing &amp; Enterprise Applications'] },
+];
+&nbsp;
+const introLines = [
+  'I’m Brahma Reddy Bhuma, a Lead Software Engineer and Technical Lead.',
+  'I have over eight years of experience building enterprise software with .NET.',
+  'I focus on secure applications, thoughtful architecture, and dependable delivery.',
+  'I enjoy mentoring teams and turning complex challenges into practical solutions.',
+  'Let’s build what’s next.',
+];
+const defaultCaption = 'Thoughtful engineering. Measurable impact.';
+&nbsp;
+function Navigation() {
+  return (
+    &lt;nav className="top-nav" aria-label="Primary navigation"&gt;
+      &lt;a className="nav-brand" href="#top" aria-label="Go to top"&gt;&lt;span&gt;BR&lt;/span&gt;&lt;/a&gt;
+      &lt;div className="nav-links"&gt;
+        &lt;a href="#intro"&gt;Introduction&lt;/a&gt;&lt;a href="#experience"&gt;Experience&lt;/a&gt;&lt;a href="#projects"&gt;Projects&lt;/a&gt;&lt;a href="#skills"&gt;Skills&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;a className="nav-cta" href="mailto:brahmareddybhuma5@gmail.com"&gt;&lt;span&gt;Get in touch&lt;/span&gt;&lt;i className="fa-solid fa-arrow-right" aria-hidden="true" /&gt;&lt;/a&gt;
+    &lt;/nav&gt;
+  );
+}
+&nbsp;
+function Hero() {
+  return (
+    &lt;header className="hero-section" id="top"&gt;
+      &lt;div className="container-fluid hero-content"&gt;
+        &lt;div className="row align-items-center"&gt;
+          &lt;div className="col-lg-8 profile-column"&gt;
+            &lt;div className="profile-area"&gt;
+              &lt;div className="profile-photo-wrap"&gt;
+                &lt;img src={profileImage} className="profile-img" alt="Portrait of Brahma Reddy Bhuma" /&gt;
+                &lt;span className="availability-dot" aria-label="Available for opportunities" /&gt;
+              &lt;/div&gt;
+              &lt;div className="profile-text"&gt;
+                &lt;p className="eyebrow"&gt;Lead Software Engineer&lt;/p&gt;
+                &lt;h1&gt;Brahma Reddy&lt;br /&gt;&lt;strong&gt;Bhuma.&lt;/strong&gt;&lt;/h1&gt;
+                &lt;p className="hero-summary"&gt;Technical leader building secure, scalable enterprise products across financial services, manufacturing and e-commerce.&lt;/p&gt;
+                &lt;div className="hero-actions"&gt;
+                  &lt;a className="primary-action" href="#experience"&gt;View experience &lt;i className="fa-solid fa-arrow-down" aria-hidden="true" /&gt;&lt;/a&gt;
+                  &lt;a className="secondary-action" href="https://www.linkedin.com/in/brahma-reddy-bhuma-586496152/" target="_blank" rel="noopener noreferrer"&gt;&lt;i className="fa-brands fa-linkedin" aria-hidden="true" /&gt; LinkedIn&lt;/a&gt;
+                  &lt;a className="secondary-action resume-action" href={`${import.meta.env.BASE_URL}Brahma-Reddy-Bhuma-Resume.pdf`} download="Brahma-Reddy-Bhuma-Resume.pdf"&gt;&lt;i className="fa-solid fa-download" aria-hidden="true" /&gt; Download resume&lt;/a&gt;
+                &lt;/div&gt;
+                &lt;div className="contact-info"&gt;
+                  &lt;a href="mailto:brahmareddybhuma5@gmail.com"&gt;&lt;i className="fa-solid fa-envelope" aria-hidden="true" /&gt;&lt;span&gt;brahmareddybhuma5@gmail.com&lt;/span&gt;&lt;/a&gt;
+                  &lt;a href="tel:+918466031466"&gt;&lt;i className="fa-solid fa-phone" aria-hidden="true" /&gt;&lt;span&gt;+91 8466031466&lt;/span&gt;&lt;/a&gt;
+                &lt;/div&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;div className="col-lg-4 hero-stat-column"&gt;
+            &lt;div className="hero-stat"&gt;&lt;span className="stat-number"&gt;8.9&lt;/span&gt;&lt;span className="stat-plus"&gt;+&lt;/span&gt;&lt;p&gt;Years of&lt;br /&gt;engineering experience&lt;/p&gt;&lt;/div&gt;
+            &lt;div className="hero-tech"&gt;&lt;span className="hero-tech-featured"&gt;.NET Core&lt;/span&gt;&lt;span className="hero-tech-featured"&gt;.NET 8/9/10&lt;/span&gt;&lt;span&gt;Blazor&lt;/span&gt;&lt;span&gt;Azure&lt;/span&gt;&lt;span&gt;SQL&lt;/span&gt;&lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/header&gt;
+  );
+}
+&nbsp;
+function Introduction() {
+  const [caption, setCaption] = useState(defaultCaption);
+  const [playing, setPlaying] = useState(false);
+  const [hasPlayed, setHasPlayed] = useState(false);
+  const playingRef = useRef(false);
+&nbsp;
+  useEffect(() =&gt; () =&gt; {
+    playingRef.current = false;
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  }, []);
+&nbsp;
+  const stop = (message = defaultCaption) =&gt; {
+    playingRef.current = false;
+    setPlaying(false);
+    setCaption(message);
+  };
+&nbsp;
+  const speakLine = (index, voice) =&gt; {
+    if (!playingRef.current) return;
+    if (index &gt;= introLines.length) {
+      stop();
+      return;
+    }
+    setCaption(introLines[index]);
+    const utterance = new SpeechSynthesisUtterance(introLines[index]);
+    utterance.lang = voice?.lang || 'en-IN';
+    utterance.pitch = 0.88;
+    utterance.rate = 0.92;
+    utterance.volume = 1;
+    if (voice) utterance.voice = voice;
+    utterance.onend = () =&gt; speakLine(index + 1, voice);
+    utterance.onerror = () =&gt; {
+      if (playingRef.current) stop('Voice playback failed. Check your browser’s speech settings and try again.');
+    };
+    window.speechSynthesis.speak(utterance);
+  };
+&nbsp;
+  const toggleSpeech = () =&gt; {
+    if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
+      stop('Spoken introductions are not supported by this browser.');
+      return;
+    }
+    if (playingRef.current) {
+      window.speechSynthesis.cancel();
+      stop();
+      setHasPlayed(false);
+      return;
+    }
+    const voices = window.speechSynthesis.getVoices();
+    const englishVoices = voices.filter((voice) =&gt; /^en(-|$)/i.test(voice.lang));
+    const voice = englishVoices.find((item) =&gt; /\b(male|guy|david|mark|daniel|alex|james|ravi|prabhat|rishi)\b/i.test(item.name))
+      || englishVoices.find((item) =&gt; /^en-IN$/i.test(item.lang))
+      || englishVoices[0];
+    playingRef.current = true;
+    setPlaying(true);
+    setHasPlayed(true);
+    speakLine(0, voice);
+  };
+&nbsp;
+  return (
+    &lt;section className="intro-section" id="intro" aria-labelledby="intro-title"&gt;
+      &lt;div className="intro-layout"&gt;
+        &lt;div className={`intro-visual${playing ? ' is-playing' : ''}`}&gt;
+          &lt;img src={profileImage} alt="Portrait of Brahma Reddy Bhuma" /&gt;
+          &lt;span className="intro-frame-mark" aria-hidden="true"&gt;BR / 01&lt;/span&gt;
+          &lt;span className="intro-caption" aria-live="polite"&gt;{caption}&lt;/span&gt;
+          &lt;button className="intro-play" type="button" onClick={toggleSpeech} aria-pressed={playing}&gt;
+            &lt;i className={`fa-solid ${playing ? 'fa-stop' : 'fa-volume-high'}`} aria-hidden="true" /&gt;
+            &lt;span&gt;{playing ? 'Stop introduction' : hasPlayed ? 'Replay spoken introduction' : 'Play spoken introduction'}&lt;/span&gt;
+          &lt;/button&gt;
+        &lt;/div&gt;
+        &lt;div className="intro-copy"&gt;
+          &lt;p className="section-kicker"&gt;Spoken introduction &lt;span&gt;— about 20 sec&lt;/span&gt;&lt;/p&gt;
+          &lt;h2 id="intro-title"&gt;Good work starts&lt;br /&gt;with &lt;em&gt;good people.&lt;/em&gt;&lt;/h2&gt;
+          &lt;p&gt;Get to know my approach to building dependable software, growing strong teams, and solving meaningful problems.&lt;/p&gt;
+          &lt;a href="#experience"&gt;Explore my work &lt;i className="fa-solid fa-arrow-right" aria-hidden="true" /&gt;&lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+  );
+}
+&nbsp;
+function Highlights() {
+  const items = [
+    ['fa-briefcase', '8.9+', 'Years Experience'],
+    ['fa-gears', 'Technical', 'Leadership'],
+    ['fa-building', 'Enterprise', 'Applications'],
+    ['fa-shield-halved', 'Security Focused', 'Solutions'],
+    ['fa-globe', 'Multiple', 'Domains'],
+    ['fa-users', 'Team Mentorship', '&amp; Collaboration'],
+  ];
+  return (
+    &lt;section className="highlights-section py-4" aria-label="Career highlights"&gt;
+      &lt;div className="container-fluid resume-container"&gt;&lt;div className="row text-center"&gt;
+        {items.map(([icon, title, caption]) =&gt; &lt;div className="col-md highlight-item" key={title}&gt;&lt;i className={`fa-solid ${icon}`} aria-hidden="true" /&gt;&lt;h3&gt;{title}&lt;/h3&gt;&lt;p&gt;{caption}&lt;/p&gt;&lt;/div&gt;)}
+        &lt;blockquote className="highlight-quote"&gt;&lt;i className="fa-solid fa-quote-left" aria-hidden="true" /&gt;&lt;p&gt;Turning ideas into scalable, secure and impactful solutions.&lt;/p&gt;&lt;/blockquote&gt;
+      &lt;/div&gt;&lt;/div&gt;
+    &lt;/section&gt;
+  );
+}
+&nbsp;
+function InfoCard({ title, children, className = '' }) {
+  return &lt;section className={`card custom-card ${className}`}&gt;&lt;div className="card-header"&gt;{title}&lt;/div&gt;&lt;div className="card-body"&gt;{children}&lt;/div&gt;&lt;/section&gt;;
+}
+&nbsp;
+function SummaryColumn() {
+  const competencies = [
+    ['Technical Leadership', 'Solution Design &amp; Architecture', 'Client &amp; Stakeholder Management', 'ASP.NET Core &amp; Blazor Development', 'REST API Development &amp; Integration'],
+    ['Database Design &amp; Optimization', 'Agile &amp; Scrum Methodologies', 'Team Mentoring &amp; Code Reviews', 'Release &amp; Deployment Management', 'Production Support &amp; Incident Resolution'],
+  ];
+  return (
+    &lt;div className="col-lg-3"&gt;
+      &lt;InfoCard title="Career Objective"&gt;
+        To contribute as a Technical Lead in a growth-oriented organization by applying 8+ years of .NET expertise to enterprise application development, team mentorship, and impactful technology solutions.
+      &lt;/InfoCard&gt;
+      &lt;InfoCard title="Profile Summary" className="mt-4"&gt;&lt;ul&gt;
+        &lt;li&gt;8.9+ years designing and delivering enterprise-scale applications&lt;/li&gt;
+        &lt;li&gt;Expertise in ASP.NET Core, Blazor, C#, Web API, WCF, and Entity Framework Core&lt;/li&gt;
+        &lt;li&gt;Experience in financial services, trading, wealth management, e-commerce, and manufacturing&lt;/li&gt;
+        &lt;li&gt;Security-focused applications, MFA, SSO, and third-party integrations&lt;/li&gt;
+        &lt;li&gt;Hands-on REST API, messaging, and microservices development&lt;/li&gt;
+        &lt;li&gt;Technical leadership, mentoring, sprint planning, and client collaboration&lt;/li&gt;
+      &lt;/ul&gt;&lt;/InfoCard&gt;
+      &lt;InfoCard title="Core Competencies" className="mt-4"&gt;&lt;div className="row"&gt;{competencies.map((list, index) =&gt; &lt;div className="col-6" key={index}&gt;&lt;ul&gt;{list.map((item) =&gt; &lt;li key={item}&gt;{item}&lt;/li&gt;)}&lt;/ul&gt;&lt;/div&gt;)}&lt;/div&gt;&lt;/InfoCard&gt;
+      &lt;InfoCard title="Education" className="mt-4"&gt;&lt;strong&gt;B.Tech, Computer Science and Engineering&lt;/strong&gt;&lt;p className="education-details"&gt;Prakasam Engineering College (JNTUK)&lt;br /&gt;2012–2016 · Kandukur, Andhra Pradesh&lt;/p&gt;&lt;/InfoCard&gt;
+    &lt;/div&gt;
+  );
+}
+&nbsp;
+function ExperienceTimeline() {
+  return (
+    &lt;section className="experience-section" id="experience"&gt;
+      &lt;h2&gt;Professional Experience&lt;/h2&gt;
+      &lt;div className="timeline"&gt;{experience.map((job) =&gt; (
+        &lt;article className="timeline-item" key={job.title}&gt;
+          &lt;p className="date-range"&gt;&lt;span&gt;{job.dates[0]}&lt;/span&gt;&lt;span&gt;{job.dates[1]}&lt;/span&gt;&lt;/p&gt;
+          &lt;div className="timeline-content"&gt;
+            &lt;div className="experience-heading"&gt;&lt;h5&gt;{job.title}&lt;/h5&gt;&lt;div className="company-brand-stack" aria-label={job.brandLabel}&gt;
+              {job.brands.map((brand) =&gt; &lt;img className={`company-brand ${brand.className}`} src={brand.src} alt={brand.alt} key={brand.alt} /&gt;)}
+            &lt;/div&gt;&lt;/div&gt;
+            &lt;p className="client-info"&gt;{job.details}&lt;/p&gt;
+            &lt;ul&gt;{job.points.map((point) =&gt; &lt;li key={point}&gt;{point}&lt;/li&gt;)}&lt;/ul&gt;
+            {job.project &amp;&amp; &lt;p className="tech-stack-item"&gt;&lt;strong&gt;Project:&lt;/strong&gt; {job.project}&lt;/p&gt;}
+            &lt;p className="tech-stack-item"&gt;&lt;strong&gt;Tech Stack:&lt;/strong&gt; {job.stack}&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/article&gt;
+      ))}&lt;/div&gt;
+    &lt;/section&gt;
+  );
+}
+&nbsp;
+function Projects() {
+  return (
+    &lt;section className="key-projects" id="projects" aria-labelledby="key-projects-title"&gt;
+      &lt;h2 id="key-projects-title"&gt;Key Projects&lt;/h2&gt;
+      &lt;div className="project-grid"&gt;{projects.map((project) =&gt; (
+        &lt;article className="project-card" key={project.title}&gt;
+          &lt;h3&gt;&lt;i className={`fa-solid ${project.icon}`} aria-hidden="true" /&gt; {project.title}&lt;/h3&gt;
+          &lt;p className="project-meta"&gt;{project.meta}&lt;/p&gt;&lt;p&gt;{project.summary}&lt;/p&gt;
+          &lt;ul&gt;{project.points.map((point) =&gt; &lt;li key={point}&gt;{point}&lt;/li&gt;)}&lt;/ul&gt;
+        &lt;/article&gt;
+      ))}&lt;/div&gt;
+    &lt;/section&gt;
+  );
+}
+&nbsp;
+function Skills() {
+  return (
+    &lt;div className="col-lg-2" id="skills"&gt;
+      &lt;InfoCard title="Technical Skills"&gt;&lt;div className="skills-grid"&gt;
+        {skillGroups.map((group) =&gt; &lt;section className="skill-group" key={group.title}&gt;&lt;h6&gt;{group.title}&lt;/h6&gt;&lt;ul&gt;{group.items.map((skill) =&gt; &lt;li key={skill}&gt;{skill}&lt;/li&gt;)}&lt;/ul&gt;&lt;/section&gt;)}
+      &lt;/div&gt;&lt;/InfoCard&gt;
+    &lt;/div&gt;
+  );
+}
+&nbsp;
+function Resume() {
+  return (
+    &lt;main className="main-content-section"&gt;
+      &lt;div className="container-fluid resume-container"&gt;&lt;div className="row"&gt;
+        &lt;SummaryColumn /&gt;
+        &lt;div className="col-lg-7"&gt;&lt;ExperienceTimeline /&gt;&lt;Projects /&gt;&lt;/div&gt;
+        &lt;Skills /&gt;
+      &lt;/div&gt;&lt;/div&gt;
+    &lt;/main&gt;
+  );
+}
+&nbsp;
+function Footer() {
+  return (
+    &lt;footer className="footer"&gt;
+      &lt;div className="container"&gt;&lt;div className="row"&gt;&lt;div className="col-md-12 text-center"&gt;Proven Experience | Strong Leadership | Innovative Solutions | Continuous Growth&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+      &lt;div className="closing-note"&gt;&lt;span&gt;“Let’s build a smarter, more connected future together.”&lt;/span&gt;&lt;/div&gt;
+    &lt;/footer&gt;
+  );
+}
+&nbsp;
+export default function App() {
+  return &lt;&gt;&lt;div className="menu-shell"&gt;&lt;Navigation /&gt;&lt;/div&gt;&lt;Hero /&gt;&lt;Introduction /&gt;&lt;Highlights /&gt;&lt;Resume /&gt;&lt;Footer /&gt;&lt;/&gt;;
+}
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://vitest.dev/" target="_blank" rel="noopener noreferrer">Vitest</a>
+                at 2026-12-30T16:54:36.708Z
+            </div>
+        <script src="prettify.js"></script>
+        <script src="sorter.js"></script>
+        <script src="block-navigation.js"></script>
+        <script src="tooltip.js"></script>
+        <script src="init.js"></script>
+    </body>
+</html>
+    

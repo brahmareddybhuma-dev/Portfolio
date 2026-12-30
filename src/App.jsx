@@ -135,16 +135,21 @@ const introLines = [
 ];
 const defaultCaption = 'Thoughtful engineering. Measurable impact.';
 
+function Navigation() {
+  return (
+    <nav className="top-nav" aria-label="Primary navigation">
+      <a className="nav-brand" href="#top" aria-label="Go to top"><span>BR</span></a>
+      <div className="nav-links">
+        <a href="#intro">Introduction</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
+      </div>
+      <a className="nav-cta" href="mailto:brahmareddybhuma5@gmail.com"><span>Get in touch</span><i className="fa-solid fa-arrow-right" aria-hidden="true" /></a>
+    </nav>
+  );
+}
+
 function Hero() {
   return (
     <header className="hero-section" id="top">
-      <nav className="top-nav" aria-label="Primary navigation">
-        <a className="nav-brand" href="#top" aria-label="Go to top"><span>BR</span></a>
-        <div className="nav-links">
-          <a href="#intro">Introduction</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
-        </div>
-        <a className="nav-cta" href="mailto:brahmareddybhuma5@gmail.com"><span>Get in touch</span><i className="fa-solid fa-arrow-right" aria-hidden="true" /></a>
-      </nav>
       <div className="container-fluid hero-content">
         <div className="row align-items-center">
           <div className="col-lg-8 profile-column">
@@ -377,5 +382,5 @@ function Footer() {
 }
 
 export default function App() {
-  return <><Hero /><Introduction /><Highlights /><Resume /><Footer /></>;
+  return <><div className="menu-shell"><Navigation /></div><Hero /><Introduction /><Highlights /><Resume /><Footer /></>;
 }
